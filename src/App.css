@@ -1,0 +1,48 @@
+footer {
+  background-color: #1a1a1a !important; /* Darker than standard Bootstrap dark */
+}
+
+/* Social Icon Circles */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  background: #0d6efd; /* Primary color */
+  color: #fff;
+  transform: translateY(-5px);
+}
+
+/* Footer Link Hover Effects */
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #adb5bd;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #0d6efd;
+  padding-left: 8px; /* Smooth slide effect */
+}
+
+/* Newsletter Input */
+footer .form-control::placeholder {
+  color: #6c757d;
+}
+
+footer .form-control:focus {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
